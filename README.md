@@ -9,6 +9,7 @@ A passing run: every guest got exactly one upright, full cup on the coaster in f
 - Team: Servo Cafe
 - Video: [docs/servo-cafe-run.mp4](docs/servo-cafe-run.mp4), one full run on the cloud machine sped up to 60 seconds, with captions showing what each waiter is doing
 - The run that fails: [docs/servo-cafe-rush-fail.mp4](docs/servo-cafe-rush-fail.mp4), the same cafe with `"rush": true`. The waiters hurry, 16 boba spill, one arm jams, and the result is FAIL.
+- Overhead video: [docs/servo-cafe-screen-recording.mp4](docs/servo-cafe-screen-recording.mp4), a screen recording of the live `overhead-cam` feed in the Viam app while both waiters serve, sped up from 6 min 21 s to 60 seconds
 
 ![The whole floor, seen by scene-cam](docs/scene.jpg)
 
